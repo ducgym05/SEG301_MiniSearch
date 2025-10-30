@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mom & Baby Search Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Mom & Baby Health Search</h1>
+        <p>Find trusted information on maternal and child health.</p>
+        <form action="/search" method="POST">
+            <input type="text" name="query" placeholder="Enter your query (e.g., fever in babies)" required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>
